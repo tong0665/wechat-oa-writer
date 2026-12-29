@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="308" viewBox="0 0 1120 308" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">从骑行选题到公众号草稿</title>
+  <desc id="desc">用第一次骑完 20 公里的选题或照片开始创作。生成文章后，在本地预览并修改标题、封面和正文。确认后才同步至公众号草稿箱，不会群发。</desc>
+  <style>
+    text {font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans CN",sans-serif}
+    .heading {font-size:29px;font-weight:650;fill:#163e34;letter-spacing:1px}
+    .caption {font-size:22px;fill:#38594f}
+    .num {font-size:24px;font-style:italic;font-family:Georgia,"Times New Roman",serif;font-weight:700;fill:#ba4a1b}
+    .label {font-size:19px;font-weight:650;fill:#173f35;text-anchor:middle}
+    .line {stroke:#173f35;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+    .ink {fill:none;stroke:#173f35;stroke-linecap:round;stroke-linejoin:round}
+    .copy {fill:none;stroke:#79988c;stroke-width:4;stroke-linecap:round}
+  </style>
+  <defs>
+    <g id="hills">
+      <path fill="#bfe3d8" d="M0 0h160v90H0z"/>
+      <circle fill="#ff884a" cx="116" cy="26" r="16"/>
+      <path fill="#fffef6" d="M16 23a7 7 0 0 1 8-7 11 11 0 0 1 21-1 8 8 0 0 1 10 8Z"/>
+      <path fill="#6aa98b" d="M0 51Q28 21 69 44T160 29V90H0Z"/>
+      <path fill="#276553" d="M0 40Q30 35 72 57Q109 73 160 47V90H0Z"/>
+      <path fill="#a4ce80" d="M0 69Q58 48 160 70V90H0Z"/>
+      <path fill="#ffe9ba" d="M89 60Q118 65 96 70T84 90h29Q87 79 108 72T89 60"/>
+    </g>
+  </defs>
+  <rect width="1120" height="308" rx="20" fill="#faf7ed"/>
+  <g fill="#dce8d9">
+    <ellipse cx="190" cy="179" rx="115" ry="9"/>
+    <ellipse cx="560" cy="179" rx="120" ry="9"/>
+    <ellipse cx="930" cy="179" rx="115" ry="9"/>
+  </g>
+  <g fill="none" stroke="#b35427" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M324 111Q367 90 423 107m-15-13 15 13-19 5"/>
+    <path d="M696 111Q739 90 795 107m-15-13 15 13-19 5"/>
+  </g>
+
+  <!-- A photo and a story idea. -->
+  <g transform="translate(190 0)">
+    <g transform="translate(-100 65) rotate(-6)">
+      <rect class="line" x="5" y="5" width="170" height="111" rx="6" fill="#3e826d"/>
+      <rect class="line" width="170" height="111" rx="6" fill="#fffefa"/>
+      <use href="#hills" transform="translate(7 7) scale(.975)"/>
+      <path d="M69 102h32" class="ink" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(-61 113)">
+      <g fill="none" stroke="#fffefa" stroke-width="5.5"><circle cx="0" cy="18" r="17.5"/><circle cx="63" cy="18" r="17.5"/></g>
+      <g class="ink" stroke-width="3.7"><circle cx="0" cy="18" r="17.5"/><circle cx="63" cy="18" r="17.5"/></g>
+      <path class="ink" stroke-width="6.5" d="m0 18 19-25 12 25H0m31 0L52-9 19-7m44 25L49-18h11M31 18 15-17"/>
+      <path fill="none" stroke="#ffae60" stroke-width="2.7" stroke-linejoin="round" d="m0 18 19-25 12 25H0m31 0L52-9 19-7m44 25L50-15M31 18 16-15"/>
+      <path class="ink" stroke-width="5" d="M9-17h14m30-1h8"/>
+      <circle class="line" cx="31" cy="18" r="4.5" fill="#fffefa"/>
+    </g>
+    <path class="line" fill="#ffba80" d="M-14 23H101q10 0 10 10v27q0 10-10 10H10L-8 84l2-14h-8q-10 0-10-10V33q0-10 10-10Z"/>
+    <text class="label" x="43" y="53">骑行 20 公里</text>
+    <path class="ink" stroke-width="3.2" d="m-60 43-6-13m-7 20-13-6"/>
+  </g>
+
+  <!-- A draft in the editor and its phone preview. -->
+  <g transform="translate(560 0)">
+    <rect class="line" x="-96" y="36" width="177" height="131" rx="10" fill="#275c4d"/>
+    <rect class="line" x="-101" y="31" width="177" height="131" rx="10" fill="#fffefa"/>
+    <path class="line" fill="#b8dfce" d="M-101 54V41q0-10 10-10H66q10 0 10 10v13Z"/>
+    <g fill="#245744"><circle cx="-86" cy="43" r="3"/><circle cx="-75" cy="43" r="3"/><circle cx="-64" cy="43" r="3"/></g>
+    <path d="M-83 71H2" class="ink" stroke-width="6.5"/>
+    <use href="#hills" transform="translate(-86 83) scale(.46)"/>
+    <path class="copy" d="M-1 86h25M-1 98h19M-1 110h24M-1 122h14m-96 12h100m-100 12h61"/>
+    <g transform="translate(35 64)">
+      <rect x="-3" y="1" width="72" height="115" class="line" rx="12" fill="#224f41"/>
+      <rect width="72" height="115" class="line" rx="12" fill="#fffefa"/>
+      <path class="ink" stroke-width="3.5" d="M29 9h14M10 24h38"/>
+      <use href="#hills" transform="translate(8 31) scale(.35)"/>
+      <path class="copy" style="stroke-width:3" d="M10 73h52M10 81h44M10 89h49M10 97h30"/>
+      <path class="ink" stroke-width="3" d="M28 108h16"/>
+    </g>
+    <g transform="translate(-21 173) rotate(24)" class="line">
+      <path fill="#ff884a" d="M-9-89H9v69H-9Z"/>
+      <path fill="#ffc497" d="M-9-88v-10q0-5 5-5h8q5 0 5 5v10Z"/>
+      <path fill="#fff2cf" d="M-9-91H9v8H-9Zm0 71H9L0 0Z"/>
+      <path d="M0-83v63"/>
+      <path fill="#173f35" d="m0 0-3-8h6Z"/>
+    </g>
+  </g>
+
+  <!-- One approved article saved as a draft. -->
+  <g transform="translate(930 0)">
+    <path class="line" d="M-99 126l23-47H70l23 47v41H-99Z" fill="#498b73"/>
+    <rect class="line" x="-67" y="32" width="123" height="129" rx="7" fill="#fffefa"/>
+    <path class="ink" stroke-width="6.5" d="M-51 51h62"/>
+    <use href="#hills" transform="translate(-53 60) scale(.59)"/>
+    <path class="copy" d="M-51 120h77m-77 10h48"/>
+    <path class="line" fill="#89ccae" d="M-99 124h59l8 15h57l8-15h60v44q0 10-10 10H-89q-10 0-10-10Z"/>
+    <path class="ink" stroke-width="3" d="M-19 157h32"/>
+    <g transform="translate(61 62)">
+      <circle class="line" cx="0" cy="3" r="31" fill="#275c4d"/>
+      <circle class="line" r="31" fill="#ffb577"/>
+      <path class="ink" stroke-width="6" d="m-14 0 10 10 19-21"/>
+    </g>
+    <path class="ink" stroke-width="3" d="m90 28 7-9m3 21 13-4"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text class="heading" x="190" y="232"><tspan class="num">01</tspan><tspan dx="12">提供选题</tspan></text>
+    <text class="caption" x="190" y="273">说个想法，或发几张照片</text>
+    <text class="heading" x="560" y="232"><tspan class="num">02</tspan><tspan dx="12">本地审稿</tspan></text>
+    <text class="caption" x="560" y="273">预览标题、封面和正文</text>
+    <text class="heading" x="930" y="232"><tspan class="num">03</tspan><tspan dx="12">存入草稿箱</tspan></text>
+    <text class="caption" x="930" y="273">确认后再同步，不会群发</text>
+  </g>
+</svg>
