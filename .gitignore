@@ -1,0 +1,27 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Generated WeChat articles, uploads, approvals and receipts
+.wechat-state.json
+.wechat.lock
+approval.json
+review.json
+draft_*.json
+article.json
+article.html
+wechat-content.html
+preview.html
+assets/
+outputs/
+*.zip
+
+# Python and macOS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
